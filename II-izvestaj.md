@@ -6,4 +6,4 @@
    * animacija
 
 ## Izgled projekta:
-https://github.com/MATF-RG18/RG152-kolca/blob/master/slike/Screenshot2.png
+![](https://github.com/MATF-RG18/RG152-kolca/blob/master/slike/Screenshot2.png)
