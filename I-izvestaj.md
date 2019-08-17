@@ -5,7 +5,6 @@
 
 ## Plan za sledeci izvestaj:
    * kreiranje prepreka
-   * osvetljenje
    * organizacija koda u fajlove
 
 ## Izgled projekta:
